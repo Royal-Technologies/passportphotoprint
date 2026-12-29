@@ -742,8 +742,8 @@ body::before {
     flex-direction: row;
     gap: 0;
     /* No gap between columns */
-    padding: 2px 4px;
-    /* Minimal outer padding */
+    padding: 3px 4px;
+    /* Minimal outer padding (~0.875mm top margin approx) */
     width: 136px;
     height: 203px;
     grid-template-columns: none;
@@ -759,6 +759,14 @@ body::before {
     display: flex;
     flex-direction: column;
     gap: 0;
+}
+
+.p4r-col-left {
+    align-items: flex-start;
+}
+
+.p4r-col-right {
+    align-items: flex-end;
 }
 
 /* Left Column: Rotated Photos (50mm width x 40mm height on paper) -> 66px x 53px visually */
